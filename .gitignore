@@ -1,4 +1,5 @@
 .DS_Store
+/local/
 /venv/
 /venv.old/
 /venv.stale.runtime-*/
