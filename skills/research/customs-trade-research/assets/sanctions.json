@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "description": "Sample sanctions and export-control flags for demo — not official party lists.",
+    "lists": ["demo-entity", "demo-country-overlay"],
+    "version": "2026-demo-1"
+  },
+  "country_overlays": [
+    {
+      "origin_country": "RU",
+      "destination_country": "DE",
+      "severity": "high",
+      "summary": "Broad EU restrictive measures on Russia-origin goods; many HS chapters require licence or are prohibited.",
+      "program_codes": ["EU-RU-2022-DEMO"]
+    },
+    {
+      "origin_country": "IR",
+      "destination_country": "US",
+      "severity": "high",
+      "summary": "US comprehensive sanctions on Iran; petroleum and financial channels heavily restricted.",
+      "program_codes": ["US-IR-DEMO"]
+    },
+    {
+      "origin_country": "BY",
+      "destination_country": "DE",
+      "severity": "medium",
+      "summary": "Belarus sectoral measures — dual-use and potash-related controls in sample.",
+      "program_codes": ["EU-BY-DEMO"]
+    }
+  ],
+  "entity_hits": [
+    {
+      "name": "Demo Steel Trading LLC",
+      "aliases": ["DemoSteel", "DST LLC"],
+      "countries": ["RU"],
+      "severity": "high",
+      "summary": "Listed on demo consolidated sanctions list — asset freeze recommended in sample workflow."
+    }
+  ],
+  "hs_flags": [
+    {
+      "hs_code": "7208.51",
+      "origin_country": "RU",
+      "destination_country": "DE",
+      "severity": "high",
+      "summary": "Iron/steel from Russia to EU — subject to quota ban in this sample scenario."
+    },
+    {
+      "hs_code": "2710.19",
+      "origin_country": "IR",
+      "destination_country": "US",
+      "severity": "high",
+      "summary": "Iranian petroleum products — import generally prohibited; ECCN/export licence review required."
+    }
+  ]
+}

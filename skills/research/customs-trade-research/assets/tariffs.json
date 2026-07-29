@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "description": "Sample import duty rates for demo purposes only — not official customs data.",
+    "currency": "percent_ad_valorem",
+    "version": "2026-demo-1"
+  },
+  "rates": [
+    {
+      "hs_code": "8471.30",
+      "hs_description": "Portable automatic data processing machines (laptops)",
+      "origin_country": "CN",
+      "destination_country": "DE",
+      "mfn_duty_percent": 0.0,
+      "preferential_duty_percent": 0.0,
+      "notes": "EU CN agreement — many IT goods at 0% MFN"
+    },
+    {
+      "hs_code": "8471.30",
+      "hs_description": "Portable automatic data processing machines (laptops)",
+      "origin_country": "US",
+      "destination_country": "DE",
+      "mfn_duty_percent": 0.0,
+      "preferential_duty_percent": 0.0,
+      "notes": "Transatlantic trade — illustrative 0%"
+    },
+    {
+      "hs_code": "8703.23",
+      "hs_description": "Motor cars with spark-ignition engine 1500–3000 cc",
+      "origin_country": "JP",
+      "destination_country": "DE",
+      "mfn_duty_percent": 10.0,
+      "preferential_duty_percent": 0.0,
+      "notes": "EU-Japan EPA preferential rate shown as 0% when origin proof held"
+    },
+    {
+      "hs_code": "8703.23",
+      "hs_description": "Motor cars with spark-ignition engine 1500–3000 cc",
+      "origin_country": "CN",
+      "destination_country": "DE",
+      "mfn_duty_percent": 10.0,
+      "preferential_duty_percent": 10.0,
+      "notes": "No preferential agreement in this sample dataset"
+    },
+    {
+      "hs_code": "3004.90",
+      "hs_description": "Medicaments consisting of mixed or unmixed products for therapeutic use",
+      "origin_country": "IN",
+      "destination_country": "DE",
+      "mfn_duty_percent": 0.0,
+      "preferential_duty_percent": 0.0,
+      "notes": "Pharmaceuticals often zero-rated in EU schedules (simplified)"
+    },
+    {
+      "hs_code": "7208.51",
+      "hs_description": "Flat-rolled products of iron, hot-rolled, width >= 600mm",
+      "origin_country": "RU",
+      "destination_country": "DE",
+      "mfn_duty_percent": 0.0,
+      "preferential_duty_percent": null,
+      "notes": "Trade suspended — see sanctions overlay; rate kept for audit trail only"
+    },
+    {
+      "hs_code": "2710.19",
+      "hs_description": "Medium oils and preparations, petroleum distillates",
+      "origin_country": "IR",
+      "destination_country": "US",
+      "mfn_duty_percent": 5.25,
+      "preferential_duty_percent": null,
+      "notes": "Illustrative MFN; comprehensive sanctions may prohibit import entirely"
+    }
+  ]
+}

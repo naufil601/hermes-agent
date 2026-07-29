@@ -1,0 +1,13 @@
+# Add under mcp_servers in ~/.hermes/config.yaml
+# Replace /ABSOLUTE/PATH/TO/hermes-agent with your clone path.
+
+mcp_servers:
+  pst-trade-research:
+    command: python3
+    args:
+      - /ABSOLUTE/PATH/TO/hermes-agent/skills/research/customs-trade-research/mcp_server/server.py
+    env:
+      PST_TRADE_DATA_DIR: /ABSOLUTE/PATH/TO/hermes-agent/skills/research/customs-trade-research/assets
+      PST_TRADE_LOG_DIR: /ABSOLUTE/PATH/TO/hermes-agent/skills/research/customs-trade-research/logs
+
+# Skill: skills/research/customs-trade-research/SKILL.md (bundled)
