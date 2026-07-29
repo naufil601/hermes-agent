@@ -2,6 +2,8 @@
   <img src="assets/banner.png" alt="Hermes Agent" width="100%">
 </p>
 
+> **This fork — PST trade research:** Customs/trade compliance skill, MCP server, deterministic runner, and eval harness live at [`skills/research/customs-trade-research/`](skills/research/customs-trade-research/README.md). Start with [PST-TRADE-DEMO.md](PST-TRADE-DEMO.md) for clone instructions (`hermes-PST-trade-agent`, branch `customs-trade-research`).
+
 # Hermes Agent ☤
 <p align="center">
   <a href="https://hermes-agent.nousresearch.com/">Hermes Agent</a> | <a href="https://hermes-agent.nousresearch.com/">Hermes Desktop</a>
