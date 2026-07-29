@@ -159,7 +159,18 @@ def main() -> int:
     parser.add_argument("--origin", help="Origin ISO2")
     parser.add_argument("--destination", help="Destination ISO2")
     parser.add_argument("--json", action="store_true", help="Print full JSON result")
+    parser.add_argument(
+        "--list-cases",
+        action="store_true",
+        help="List built-in cases",
+    )
     args = parser.parse_args()
+
+    if args.list_cases:
+        for name in sorted(CASES):
+            c = CASES[name]
+            print(f"{name}: HS {c['hs_code']} {c['origin']} -> {c['destination']}")
+        return 0
 
     if args.case:
         c = CASES[args.case]
